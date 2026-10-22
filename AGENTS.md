@@ -20,7 +20,6 @@ Canonical global rules for Cursor, Claude, Codex, and OpenCode. A repo `AGENTS.m
 - Keep a visible todo list for non-trivial work, and mark items done when they are done.
 - Ask a short question when scope, risk, or success criteria are unclear.
 - **Reusable code.** Before writing new code, search this repo and the existing skills for something that already does the job. Extend that, or extract a small shared function, instead of a one-off that only fits this call site. If the same need appears twice, promote it to a named function, script, or skill with a clear input and output. Leave a one-off only when the behaviour is truly local and a shared helper would hide that.
-- **Next steps.** End every substantive reply with at least 5 concrete follow-ups, plus at least 3 new paths that are not the next micro-step. Skip only a one-line acknowledgment.
 - **Subagents.** See § 10.
 
 ## 3. Secrets
